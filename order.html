@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order | Golden Crumb Bakery</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a class="brand" href="index.html">Golden Crumb Bakery</a>
+<nav><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="cart.html">Cart</a><a href="order.html" class=on>Order</a><a href="contact.html">Contact</a><span class="badge" id="cartCount">0</span></nav></header>
+<main><h1>Place your order</h1>
+<div id="orderSummary" class="summary"></div>
+<form id="orderForm" novalidate>
+<label>Full name<input id="name" required></label>
+<label>Phone number<input id="phone" inputmode="numeric" placeholder="07XXXXXXXX" required></label>
+<label>Delivery address<textarea id="address" rows="3" required></textarea></label>
+<label>Delivery date<input id="date" type="date" required></label>
+<p class="err" id="formErr" role="alert"></p>
+<button class="btn" type="submit">Confirm order</button></form>
+<div id="thanks" class="summary" hidden></div></main>
+<footer>&copy; 2026 Golden Crumb Bakery, Anuradhapura. Fresh baked every morning.</footer>
+<script src="script.js"></script></body></html>
